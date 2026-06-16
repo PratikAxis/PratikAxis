@@ -5,7 +5,7 @@
 
 - 🌱 I’m currently learning **RAG, LLM, CI/CD**
 
-- 💬 Ask me about **Python, Math, Machine Learning**
+- 💬 Ask me about **Python, Stats, Machine Learning**
 
 - 📫 How to reach me **https://www.linkedin.com/in/pratik-sawant-854145367/**
 
