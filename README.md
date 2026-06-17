@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Pratik Sawant</h1>
 <h3 align="center">A passionate AI Product developer from India</h3>
 
-- 🔭 I’m currently working on [Expensify]([https://github.com/PratikAxis/Expensify](https://github.com/PratikAxis/RepoMind))
+- 🔭 I’m currently working on [RepoMind]([https://github.com/PratikAxis/Expensify](https://github.com/PratikAxis/RepoMind))
 
 - 🌱 I’m currently learning **RAG, LLM, CI/CD**
 
