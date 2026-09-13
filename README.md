@@ -3,9 +3,9 @@
 
 - 🔭 I’m currently working on [RepoMind]([https://github.com/PratikAxis/Expensify](https://github.com/PratikAxis/RepoMind))
 
-- 🌱 I’m currently learning **RAG, LLM, CI/CD**
+- 🌱 I’m currently learning **System Design,RAG,Agentic AI **
 
-- 💬 Ask me about **Python, Stats, Machine Learning**
+- 💬 Ask me about **Python, Machine Learning, RAG**
 
 - 📫 How to reach me **https://www.linkedin.com/in/pratik-sawant-854145367/**
 
